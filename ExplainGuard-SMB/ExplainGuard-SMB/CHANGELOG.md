@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 — 2026-10-10
+## 0.1.0 — 2026-05-02
 First public release.
 - Synthetic small-merchant transaction generator (rings, card testing, takeover; delayed chargebacks)
 - Leakage-safe streaming graph features
